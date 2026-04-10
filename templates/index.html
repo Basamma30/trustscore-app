@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TrustScore App</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div id="page1" class="page">
+    <h2>User Input</h2>
+    <input type="text" id="name" placeholder="Name"><br>
+    <input type="number" id="income" placeholder="Income"><br>
+
+    <select id="spending">
+        <option>Low</option>
+        <option>Medium</option>
+        <option>High</option>
+    </select><br>
+
+    <select id="employment">
+        <option>Student</option>
+        <option>Employed</option>
+        <option>Self-employed</option>
+        <option>Unemployed</option>
+    </select><br>
+
+    <button onclick="goToPage2()">Next</button>
+</div>
+
+<div id="page2" class="page">
+    <h2>Trust Score</h2>
+    <h1 id="score"></h1>
+
+    <div class="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <button onclick="goToPage3()">Next</button>
+</div>
+
+<div id="page3" class="page">
+    <h2>Loan Result</h2>
+    <h1 id="loanResult"></h1>
+    <button onclick="goToPage4()">Next</button>
+</div>
+
+<div id="page4" class="page">
+    <h2>Investment</h2>
+    <div id="investment"></div>
+
+    <input type="number" id="amount" placeholder="Enter ₹ amount"><br>
+    <button onclick="calculateTokens()">Convert</button>
+
+    <h3 id="tokens"></h3>
+
+    <button onclick="restartApp()">Restart</button>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
